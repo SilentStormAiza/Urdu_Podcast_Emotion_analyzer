@@ -1,0 +1,32 @@
+*.xlsx
+*.csv
+*.mp3
+*.wav
+cleaned_dataset*
+cache_v3/
+results/
+*.npy
+
+# We only want the small emotion_model.pt. 
+# Ignore large model downloads if they happen locally.
+*.bin
+*.safetensors
+*.h5
+*.pth
+!models/emotion_model.pt
+
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+.Python
+
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.streamlit/secrets.toml
