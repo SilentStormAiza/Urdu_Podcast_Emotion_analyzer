@@ -25,12 +25,12 @@ This app predicts the emotion of every clip in a transcribed Urdu podcast episod
    ```
 OR
 Live link: 
-
-
+```
+https://urdupodcastemotionanalyzer-at.streamlit.app/
 ```
 NOTE: The app expects Urdu text to generate the embeddings properly, Urdu sentences along with the start_s column. For instance:start_s, transcript
 0,میں آج بہت خوش ہوں اور مجھے یہ پوڈکاسٹ بہت پسند آیا
 25,یہ ایک بہت افسوسناک خبر ہے، مجھے یقین نہیں آ رہا
 50,کیا واقعی؟ یہ تو حیرت کی بات ہے
 75,یہ تو بہت مزے کی بات ہے، میں نے سوچا تھا کہ ایسا ہوگا
-```
+
