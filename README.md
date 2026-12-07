@@ -2,7 +2,7 @@
 
 This repository contains the source code and trained weights for the **Urdu Podcast Emotion Analyzer** Streamlit app. 
 
-**Course:** Deep Learning Course Project (Phase 2)  
+**Course:** Deep Learning Course Project (Phase 2)   
 
 ## Project Overview
 This app predicts the emotion of every clip in a transcribed Urdu podcast episode. It uses a frozen **LaBSE** (Language-agnostic BERT Sentence Embedding) encoder combined with a PyTorch MLP classifier trained on human-annotated clips (12 emotion classes). 
